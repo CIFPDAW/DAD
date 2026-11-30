@@ -1,0 +1,2 @@
+Main-Class: MiLogin_Launcher
+Class-Path: milogin.jar hello.jar lib/mysql-connector-j-9.7.0.jar

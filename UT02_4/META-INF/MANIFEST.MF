@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Main-Class: helloapp.HelloApp
+Class-Path: ./lib/mysql-connector-j-9.4.0.jar ./lib/javafx-swt.jar ./lib
+ /javafx.media.jar ./lib/javafx.fxml.jar ./lib/javafx.base.jar ./lib/jav
+ afx.web.jar ./lib/javafx.swing.jar ./lib/javafx.graphics.jar ./lib/java
+ fx.controls.jar
+Created-By: 21.0.12.1 (Ubuntu)
+

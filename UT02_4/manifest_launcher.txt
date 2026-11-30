@@ -1,0 +1,2 @@
+Main-Class: HelloApp_Launcher
+Class-Path: login.jar hello.jar
