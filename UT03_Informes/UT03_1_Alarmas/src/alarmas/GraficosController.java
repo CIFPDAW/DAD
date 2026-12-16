@@ -5,7 +5,6 @@ import javafx.concurrent.Task;
 import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
-import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 
@@ -22,7 +21,6 @@ public class GraficosController {
     @FXML private ImageView imgPropietario;
     @FXML private ImageView imgEstadoCivil;
     @FXML private Button btnActualizar;
-    @FXML private Label lblEstado;
 
     /** Crea el controlador. */
     public GraficosController() {
@@ -38,7 +36,6 @@ public class GraficosController {
     @FXML
     private void actualizar() {
         btnActualizar.setDisable(true);
-        lblEstado.setText("Generando gráficos...");
 
         My_Plotter plotter = new My_Plotter("r/graficos.R");
         Task<Boolean> tarea = new Task<>() {
@@ -51,7 +48,6 @@ public class GraficosController {
             btnActualizar.setDisable(false);
             if (tarea.getValue()) {
                 cargarImagenes();
-                lblEstado.setText("Gráficos actualizados");
             } else {
                 mostrarError(plotter.getSalida());
             }
@@ -78,7 +74,6 @@ public class GraficosController {
     }
 
     private void mostrarError(String mensaje) {
-        lblEstado.setText("No se han podido generar los gráficos");
         Alert alerta = new Alert(Alert.AlertType.ERROR, mensaje);
         alerta.setHeaderText("Error al generar los gráficos");
         alerta.show();

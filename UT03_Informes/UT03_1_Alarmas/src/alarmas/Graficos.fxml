@@ -15,7 +15,6 @@
          <children>
             <Label styleClass="titulo" text="Informe de clientes de alarmas" />
             <Button fx:id="btnActualizar" onAction="#actualizar" text="Actualizar" />
-            <Label fx:id="lblEstado" />
          </children>
       </HBox>
    </top>
