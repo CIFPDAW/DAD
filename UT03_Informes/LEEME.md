@@ -5,13 +5,13 @@ Francisco Daniel Darias González
 ## Requisitos
 
 - MySQL, R con el paquete `RMySQL`, y JDK 21 o superior con JavaFX SDK para la UT03-1.
-- En cada carpeta, copiar `db_config.ejemplo.txt` como `db_config.txt` y poner los datos de MySQL. Se puede usar un servidor remoto cambiando `host`.
 
 ## UT03-1: alarmas (`UT03_1_Alarmas`)
 
 1. Crear la base de datos con `sql/alarmas.sql` (antes hay que copiar `alarmas.csv` a la carpeta que se indica en el script).
-2. En `nbproject/project.properties`, poner en `javafx.lib` la carpeta `lib` del SDK de JavaFX.
-3. Abrir el proyecto en NetBeans y ejecutarlo.
+2. Poner el usuario y la contraseña de MySQL en el `dbConnect` de `r/graficos.R`.
+3. En `nbproject/project.properties`, poner en `javafx.lib` la carpeta `lib` del SDK de JavaFX.
+4. Abrir el proyecto en NetBeans y ejecutarlo.
 
 La app ejecuta `r/graficos.R` con la clase `My_Plotter` y muestra los cuatro gráficos, que se guardan en `graficos/`. El script también se puede lanzar solo, desde la carpeta del proyecto:
 
@@ -21,7 +21,7 @@ Rscript r/graficos.R
 
 ## UT03-2: informe de RR.HH. (`UT03_2_Empleados`)
 
-Usa la base de datos de ejemplo `employees` (https://github.com/datacharmer/test_db).
+Usa la base de datos de ejemplo `employees` (https://github.com/datacharmer/test_db). Antes hay que copiar `db_config.ejemplo.txt` como `db_config.txt` y poner los datos de MySQL.
 
 ```bash
 Rscript informe.R

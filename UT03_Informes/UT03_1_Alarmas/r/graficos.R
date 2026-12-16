@@ -3,13 +3,9 @@
 
 library(RMySQL)
 
-# Datos de conexión: se leen de db_config.txt (clave=valor)
-lineas <- grep('^[a-z]+=', readLines('db_config.txt'), value = TRUE)
-config <- as.list(sub('^[a-z]+=', '', lineas))
-names(config) <- sub('=.*', '', lineas)
-
-con <- dbConnect(RMySQL::MySQL(), user = config$usuario, password = config$contrasena,
-                 host = config$host, port = as.integer(config$puerto), dbname = config$bd)
+# Conexión a la base de datos: cambiar aquí usuario y contraseña
+con <- dbConnect(RMySQL::MySQL(), user = 'mysql_user_name', password = 'mysql_user_password',
+                 host = '127.0.0.1', dbname = 'alarmas')
 invisible(dbExecute(con, 'SET NAMES utf8mb4')) # para los acentos
 res <- dbSendQuery(con, 'SELECT * FROM alarmas')
 alarmas <- fetch(res, n = -1) # n = -1 trae todas las filas (por defecto son 500)
