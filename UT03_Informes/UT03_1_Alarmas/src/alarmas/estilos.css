@@ -1,0 +1,30 @@
+.root {
+    -fx-background-color: #ecf0f1;
+}
+
+.cabecera {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 12px;
+}
+
+.cabecera .label {
+    -fx-text-fill: #ecf0f1;
+}
+
+.cabecera .titulo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-pref-width: 350px;
+    -fx-pref-height: 350px;
+}
+
+.button {
+    -fx-background-color: #00807A;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}

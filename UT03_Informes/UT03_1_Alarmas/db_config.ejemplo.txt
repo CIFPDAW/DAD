@@ -1,0 +1,6 @@
+# Copia este archivo como db_config.txt y pon tus datos
+host=127.0.0.1
+puerto=3306
+usuario=TU_USUARIO
+contrasena=TU_CONTRASENA
+bd=alarmas

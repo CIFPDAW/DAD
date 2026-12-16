@@ -1,0 +1,19 @@
+Informe de RR.HH. a 01/08/2002
+
+a) Empleados en activo por departamento
+   Development: 61.386
+   Production: 53.304
+   Sales: 37.701
+   Customer Service: 17.569
+   Research: 15.441
+   Marketing: 14.842
+   Quality Management: 14.546
+   Human Resources: 12.898
+   Finance: 12.437
+
+b) Empleados en activo por antigüedad
+   < 5 años: 6.408
+   5 - 10 años: 53.656
+   > 10 años: 180.060
+
+c) Total de empleados en activo: 240.124
